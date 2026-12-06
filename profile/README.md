@@ -2,7 +2,7 @@
 
 ### Learn more about Vital.ai at the website:
 
-[https://www.vital.ai](https://www.vial.ai)
+[https://www.vital.ai](https://www.vital.ai)
 
 ### or in our GitHub Repositories:
 
